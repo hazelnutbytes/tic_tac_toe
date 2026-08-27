@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Real-Time Tic Tac Toe</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div
+        id="login-screen"
+        class="screen"
+    >
+
+        <h1>🎮 Tic Tac Toe</h1>
+
+        <p class="subtitle">
+            Real-Time Multiplayer Game
+        </p>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Enter your username"
+            maxlength="20"
+        >
+
+        <button id="login-btn">
+            Join Game
+        </button>
+
+        <p id="login-error"></p>
+
+    </div>
+
+
+    <div
+        id="game-screen"
+        class="screen hidden"
+    >
+
+        <h1>🎮 Tic Tac Toe</h1>
+
+        <div class="connection">
+
+            <span id="connection-dot">
+                ●
+            </span>
+
+            <span id="connection-text">
+                Connected
+            </span>
+
+        </div>
+
+
+        <div class="players">
+
+            <div
+                class="player-card"
+                id="player-x"
+            >
+
+                <span class="symbol">
+                    X
+                </span>
+
+                <span id="player-x-name">
+                    Waiting...
+                </span>
+
+            </div>
+
+
+            <div class="vs">
+                VS
+            </div>
+
+
+            <div
+                class="player-card"
+                id="player-o"
+            >
+
+                <span class="symbol">
+                    O
+                </span>
+
+                <span id="player-o-name">
+                    Waiting...
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div id="players-count">
+            Players: 0/2
+        </div>
+
+
+        <div id="turn">
+            Waiting for players...
+        </div>
+
+
+        <div class="board">
+
+            <button
+                class="cell"
+                data-index="0"
+            ></button>
+
+            <button
+                class="cell"
+                data-index="1"
+            ></button>
+
+            <button
+                class="cell"
+                data-index="2"
+            ></button>
+
+
+            <button
+                class="cell"
+                data-index="3"
+            ></button>
+
+            <button
+                class="cell"
+                data-index="4"
+            ></button>
+
+            <button
+                class="cell"
+                data-index="5"
+            ></button>
+
+
+            <button
+                class="cell"
+                data-index="6"
+            ></button>
+
+            <button
+                class="cell"
+                data-index="7"
+            ></button>
+
+            <button
+                class="cell"
+                data-index="8"
+            ></button>
+
+        </div>
+
+
+        <button
+            id="reset-btn"
+            class="reset-btn"
+        >
+            Reset Game
+        </button>
+
+
+        <div class="history-section">
+
+            <h2>
+                Game History
+            </h2>
+
+            <div id="history">
+                Loading history...
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div
+    id="winner-modal"
+    class="modal hidden"
+>
+
+    <div class="modal-content">
+
+        <div id="winner-icon">
+            🏆
+        </div>
+
+        <h2 id="winner-title">
+            Winner!
+        </h2>
+
+        <p id="winner-message"></p>
+
+        <p class="reset-message">
+            Returning to login...
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
