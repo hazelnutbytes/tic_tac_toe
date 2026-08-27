@@ -2,6 +2,9 @@
 
 A real-time multiplayer Tic Tac Toe game built using Node.js, Express.js, Socket.io and MongoDB.
 
+##live link
+https://tic-tac-toe-xmi3.onrender.com
+
 ## Technologies
 
 - Node.js
